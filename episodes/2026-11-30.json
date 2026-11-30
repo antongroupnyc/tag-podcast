@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Friday at 4.94%.",
+  "source": "4.94",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+ },
+ {
+  "headline": "SOFR stood at 3.95%.",
+  "source": "3.95",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/3.json"
+ },
+ {
+  "headline": "AI companies took more than 8% of new Manhattan office leasing in the first half of 2026, as landlords win longer terms and higher rents.",
+  "source": "qz.com",
+  "url": "https://qz.com/ai-companies-manhattan-office-leasing-strongest-year-2000-112826"
+ },
+ {
+  "headline": "Host Hotels paid $29 million for three retail condos and a parking unit at 90 Furman Street from a Starwood Capital entity.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/11/host-hotels-starwood-furman-street-retail-parking-sale/"
+ },
+ {
+  "headline": "Manhattan office investment sales topped $6.2 billion through October, the most of any major U.S. market.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/11/us-office-investment-sales-rent/"
+ },
+ {
+  "headline": "A Plaza condo seller turned a profit this month for the first time since January, ahead of the hotel's four-year facade closure.",
+  "source": "nypost.com",
+  "url": "https://nypost.com/2026/11/26/real-estate/nycs-famed-plaza-hotel-finally-sees-sales-go-positive/"
+ }
+]
