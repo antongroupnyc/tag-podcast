@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Monday at 4.93%.",
+  "source": "4.93",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+ },
+ {
+  "headline": "SOFR stood at 3.98%.",
+  "source": "3.98",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/3.json"
+ },
+ {
+  "headline": "The Anton Group has a new exclusive at 164-168 Canal Street, a six-story Chinatown building where Citibank renewed its lease for 15 years; the branch holds over $1.6B in deposits.",
+  "source": "June 30, 2026",
+  "url": "https://api.fdic.gov/banks/sod?filters=UNINUMBR:214306%20AND%20YEAR:2026"
+ },
+ {
+  "headline": "Slate Property Group made a $166M construction loan to EMP Capital Group for a rental project at 35-19 Steinway Street in Astoria.",
+  "source": "newyorkyimby.com",
+  "url": "https://newyorkyimby.com/2026/11/construction-loan-secured-for-35-19-steinway-street-in-astoria-queens.html"
+ },
+ {
+  "headline": "FM Home Loans chief David Brecher paid $32M for a Kew Gardens apartment building the seller had held for decades.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/11/david-brecher-sale-83-57-118th-street-queens/"
+ },
+ {
+  "headline": "Yellowstone Real Estate Investments filed plans for 195 apartments at 541 Lexington Avenue in Midtown East.",
+  "source": "pincusco.com",
+  "url": "https://www.pincusco.com/yellowstone-real-estate-investments-files-plans-for-195-units-in-midtown-east/"
+ }
+]
