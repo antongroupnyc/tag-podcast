@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Tuesday at 5.06%.",
+  "source": "close Tue Dec 1, 2026, published 3:46 PM EST",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+ },
+ {
+  "headline": "SOFR stood at 4.03%.",
+  "source": "effective Nov 30, 2026; latest published",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json"
+ },
+ {
+  "headline": "Lower Manhattan captured 44.2% of November Manhattan office leasing, its strongest month of demand in nearly seven years.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/november-office-market-manhattan-colliers/"
+ },
+ {
+  "headline": "Reappraisals cut the values behind 295 securitized apartment loans from $9.7B to $6.5B, about a third, over January through October.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/11/2026-apartment-reappraisals/"
+ },
+ {
+  "headline": "Alma Realty signed a $38.5M refinancing with Zions for seven rental buildings in Upper Manhattan.",
+  "source": "pincusco.com",
+  "url": "https://www.pincusco.com/alma-realty-signs-38-5m-refi-loan-with-zions-for-7-rentals-in-upper-manhattan/"
+ },
+ {
+  "headline": "Nalcorp and Clipper Equity bought the 69,530-square-foot oceanfront development site at 2015 Boardwalk West in Coney Island for $20M.",
+  "source": "rebusinessonline.com",
+  "url": "https://rebusinessonline.com/terracrg-negotiates-20m-sale-of-commercial-development-site-on-coney-island/"
+ }
+]
