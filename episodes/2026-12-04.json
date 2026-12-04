@@ -5,28 +5,38 @@
   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
  },
  {
-  "headline": "SOFR stood at 3.99%.",
-  "source": "effective Dec 2, 2026; latest published",
+  "headline": "SOFR stood at 3.93%.",
+  "source": "effective Dec 3, 2026",
   "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
  },
  {
-  "headline": "Related Companies took a $508.8 million Wells Fargo mortgage for its planned office tower at 625 Madison Avenue.",
+  "headline": "Related Companies closed a $509 million Wells Fargo mortgage for 625 Madison Avenue, a planned 684-foot office tower with a record-setting lease.",
   "source": "bisnow.com",
   "url": "https://www.bisnow.com/news/new-york/capital-markets/related-lands-508m-from-wells-fargo-for-record-breaking-office-tower"
  },
  {
-  "headline": "The owners of 101 Franklin Street in Tribeca landed a $305 million construction loan from Apollo affiliates to convert the former office building into condos.",
+  "headline": "The team converting 101 Franklin Street in Tribeca into 72 luxury condos landed a $305 million construction loan from Apollo affiliates.",
   "source": "cityrealty.com",
   "url": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/101-franklin-lands-305-million-construction-loan-ahead-tribeca-condo-launch/75626"
  },
  {
-  "headline": "ZG Capital Partners secured a $215 million Deutsche Bank refinancing for a Times Square office tower.",
+  "headline": "ZG Capital Partners refinanced a Times Square office tower with a $215 million Deutsche Bank loan.",
   "source": "bulwark.nyc",
   "url": "https://bulwark.nyc/news/67622/midtown-developer-scores-215m-refi-for-times-square-office-tower"
  },
  {
-  "headline": "Eight years after the Hudson Yards groundbreaking, Calpers and a partner put up $70 million to help refinance Hudson Commons at 441 Ninth Avenue.",
+  "headline": "Dates Matter: On December 4, 2012, Related and Oxford broke ground on the 26-acre Hudson Yards.",
   "source": "Dates Matter",
+  "url": "https://www.hudsonyardsnewyork.com/press-media/press-releases/mayor-bloomberg-and-speaker-quinn-join-related-companies-and-oxford/"
+ },
+ {
+  "headline": "Calpers and its partner agreed to put up $70 million to help refinance Hudson Commons at 441 Ninth Avenue.",
+  "source": "crainsnewyork.com",
   "url": "https://www.crainsnewyork.com/real-estate/commercial/cny-calpers-puts-up-70m-to-refinance-manhattan-office-tower-20261203/"
+ },
+ {
+  "headline": "A new $450 million loan on Hudson Commons, a 25-story office tower, is set to close December 18.",
+  "source": "fitchratings.com",
+  "url": "https://www.fitchratings.com/research/structured-finance/fitch-to-rate-nyc-commercial-mortgage-trust-2026-hc-presale-issued-02-12-2026"
  }
 ]
