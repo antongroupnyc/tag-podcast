@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Monday at 5.01%.",
+  "source": "close Mon Dec 7, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+ },
+ {
+  "headline": "SOFR stood at 3.91%.",
+  "source": "effective Dec 4, 2026",
+  "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+ },
+ {
+  "headline": "The Anton Group closed the sale of the 108-unit, 100% free-market residential condominium at 515 Ninth Avenue in Hudson Yards.",
+  "source": "internal records",
+  "url": ""
+ },
+ {
+  "headline": "SL Green secured up to $500 million in construction financing, co-led by BNY and Wells Fargo, for its 750 Third Avenue office-to-residential conversion.",
+  "source": "slgreen.gcs-web.com",
+  "url": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-secures-500-million-construction-financing-750-third"
+ },
+ {
+  "headline": "CommonWealth Partners and CalPERS lined up $450 million in five-year, fixed-rate CMBS debt to refinance Hudson Commons at 441 Ninth Avenue.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/wells-fargo-deutsche-bank-450m-cmbs-loan-hudson-commons/"
+ },
+ {
+  "headline": "A City Council bill would bar permits that combine more than two apartments into one, or turn an apartment building into a single-family home.",
+  "source": "legistar.council.nyc.gov",
+  "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=939D2EBA-E206-41CE-B2D5-3B46235320FB&ID=8337284"
+ }
+]
