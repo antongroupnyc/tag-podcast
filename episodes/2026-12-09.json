@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Tuesday at 5.01%.",
+  "source": "close Tue Dec 8, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+ },
+ {
+  "headline": "SOFR stood at 3.91%.",
+  "source": "effective Dec 7, 2026",
+  "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+ },
+ {
+  "headline": "Mayor Mamdani is calling for more than $8 billion a year in new city taxes on millionaires and the most profitable corporations.",
+  "source": "nyc.gov",
+  "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--"
+ },
+ {
+  "headline": "Anthropic took another 40,000 square feet at 350 Hudson Street, across from 330 Hudson, which it leased in full in July.",
+  "source": "nypost.com",
+  "url": "https://nypost.com/2026/12/08/real-estate/anthropic-leases-up-even-more-nyc-office-space/"
+ },
+ {
+  "headline": "A CMBS trust filed to foreclose on a $39.5 million loan on Steven Witkoff's retail space at 866 Third Avenue.",
+  "source": "pincusco.com",
+  "url": "https://www.pincusco.com/39-5m-pre-foreclosure-filed-at-midtown-east-retail-witkoff-has-owned-since-1996/"
+ },
+ {
+  "headline": "Deutsche Bank lent $215 million to refinance 1450 Broadway near Bryant Park, paying off its old CMBS loan in full.",
+  "source": "theamericandeveloper.com",
+  "url": "https://theamericandeveloper.com/news/deutsche-bank-215m-1450-broadway-refi/"
+ }
+]
