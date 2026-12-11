@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Thursday at 4.93%.",
+  "source": "close Thu Dec 10, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+ },
+ {
+  "headline": "SOFR stood at 3.91%.",
+  "source": "Dec 9, 2026",
+  "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+ },
+ {
+  "headline": "Industry City closed a $690 million refinancing, a senior loan from Apollo plus mezzanine debt from BlackRock, with the owners adding fresh equity.",
+  "source": "permitquant.com",
+  "url": "https://permitquant.com/news/industry-city-lands-690-million-refi-apollo-blackrock-brooklyn/"
+ },
+ {
+  "headline": "Extell sold its Lower East Side development site at 259 Clinton Street for $55 million after a decade of planning a residential tower there.",
+  "source": "bizjournals.com",
+  "url": "https://www.bizjournals.com/newyork/news/2026/12/10/extell-lower-east-side-bushburg-259-clinton-st.html"
+ },
+ {
+  "headline": "IBT Media, publisher of the International Business Times, bought its Garment District office building for $27 million.",
+  "source": "therealdealdaily.com",
+  "url": "https://www.therealdealdaily.com/news/nyc-s-top-deals-ibt-media-drops-27m-on-garment-district-office-building-be3c15a2d6300d3453e2"
+ },
+ {
+  "headline": "Dates Matter: New York City Center opened in the old Mecca Temple on December 11, 1943, and still operates today.",
+  "source": "Dates Matter",
+  "url": "https://www.nyhistory.org/blogs/shriner"
+ }
+]
