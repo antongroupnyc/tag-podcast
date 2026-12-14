@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Friday at 4.88%.",
+  "source": "close Fri Dec 11, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+ },
+ {
+  "headline": "SOFR stood at 4.15%.",
+  "source": "Dec 10, 2026, latest published",
+  "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+ },
+ {
+  "headline": "Expedia bought the Gehry-designed IAC Building on the High Line in Chelsea for $100 million all cash, with plans to make it its corporate office.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/expedia-buys-chelsea-iac-building-all-cash/"
+ },
+ {
+  "headline": "Natora Group bought 165 Mercer Street in SoHo for $52 million, its second SoHo purchase this year.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/natora-group-buys-165-mercer-street-spear-street-capital/"
+ },
+ {
+  "headline": "Gap signed a new 10-year lease at Durst's 5 Grand Central East on Third Avenue.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/gap-renews-lease-store-5-grand-central-east/"
+ },
+ {
+  "headline": "Kaizen Laboratories leased 16,625 square feet at 44 West 18th Street in the Flatiron.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/kaizen-laboratories-lease-44-west-18th-street/"
+ }
+]
