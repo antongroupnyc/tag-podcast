@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Tuesday at 4.84%.",
+  "source": "close Tue Dec 15, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+ },
+ {
+  "headline": "SOFR stood at 4.14%.",
+  "source": "Dec 14, 2026, latest published",
+  "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+ },
+ {
+  "headline": "TF Cornerstone and the Brodsky Organization paid $190 million for the second phase of Greenpoint Terminal in Brooklyn.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/tf-cornerstone-brodsky-buy-greenpoint-terminal/"
+ },
+ {
+  "headline": "Mayor Mamdani launched a $2.15 million pilot giving commercial tenants free lawyers in eviction cases.",
+  "source": "therealdeal.com",
+  "url": "https://therealdeal.com/new-york/2026/12/14/mamdani-starts-legal-pilot-new-office-to-fight-evictions/"
+ },
+ {
+  "headline": "Flagstar Bank is seeking a deed-in-lieu sale of the Bronx Park East complex, which could fetch more than $50 million.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/bronx-park-east-foreclosure-sale-flagstar-bank/"
+ },
+ {
+  "headline": "Federal prosecutors charged Manhattan financier Tom Tao with defrauding investors of more than $400 million tied to Manhattan towers and condos.",
+  "source": "justice.gov",
+  "url": "https://www.justice.gov/usao-sdny/pr/new-york-city-real-estate-financier-charged-defrauding-investors-over-400-million"
+ }
+]
