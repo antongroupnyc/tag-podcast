@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Tuesday at 5.07%.",
+  "source": "close Tue Dec 29, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+ },
+ {
+  "headline": "SOFR stood at 4.22%.",
+  "source": "Dec 28, 2026, latest published",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/2.json"
+ },
+ {
+  "headline": "Dermot Company and Affinius Capital secured a $125 million refinancing from BayernLB for 220 East 72nd Street.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/bayernlb-originates-125m-refi-220-east-72-street/"
+ },
+ {
+  "headline": "Joyland Management and Galaxy Developers paid $23 million for a church site at 228 West 29th Street in Chelsea.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/joyland-management-buys-228-west-29th-street/"
+ },
+ {
+  "headline": "Kahen Properties acquired the office building at 110 East 23rd Street in the Flatiron District for $19.2 million.",
+  "source": "traded.co",
+  "url": "https://traded.co/deals/new-york/office/sale/110-east-23rd-street-kahen-properties-2026/"
+ },
+ {
+  "headline": "Two tower cranes are now up at 2 World Trade Center, where the concrete core is taking shape ahead of steel construction next year.",
+  "source": "newyorkyimby.com",
+  "url": "https://newyorkyimby.com/2026/12/2-world-trade-centers-core-begins-formation-in-financial-district-manhattan.html"
+ }
+]
