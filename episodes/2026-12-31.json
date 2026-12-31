@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Wednesday at 5.06%.",
+  "source": "close Wed Dec 30, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+ },
+ {
+  "headline": "SOFR stood at 4.21%.",
+  "source": "Dec 29, 2026, latest published",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/2.json"
+ },
+ {
+  "headline": "Fouerti Realty and Saffayeh Group paid $32.7 million in a contract flip for the former Princeton Club at 15 West 43rd Street.",
+  "source": "pincusco.com",
+  "url": "https://www.pincusco.com/fouerti-realty-saffayeh-group-buy-former-princeton-club-for-32-7m-in-contract-flip/"
+ },
+ {
+  "headline": "Integritas Capital provided a $30 million loan to turn four office buildings on Canal Street in Chinatown into luxury condominiums.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/integritas-capital-office-to-resi-conversion-chinatown-manhattan/"
+ },
+ {
+  "headline": "Terreno Realty acquired a fully leased Port Morris industrial property at 900 East 138th Street for $35.9 million.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/terreno-realty-acquires-bronx-900-east-138th-street/"
+ },
+ {
+  "headline": "The Interborough Express could require the use of eminent domain on as many as 12 properties in Brooklyn and Queens, according to the MTA's review.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/ibx-mta-draft-environment-impact-statement/"
+ }
+]
