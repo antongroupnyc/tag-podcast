@@ -1,0 +1,32 @@
+[
+ {
+  "headline": "The 10-year Treasury closed Thursday at 5.21%.",
+  "source": "close Thu Dec 31, 2026",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+ },
+ {
+  "headline": "SOFR stood at 4.20%.",
+  "source": "Dec 30, 2026, latest published",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/3.json"
+ },
+ {
+  "headline": "Gindi Capital and its partners acquired the Knickerbocker Hotel's retail condominium at 1466 Broadway from Invesco for $108.7 million.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/gindi-capital-buys-1466-broadway-retail/"
+ },
+ {
+  "headline": "Institutional investors represented 17.4% of New York metro office investment in 2026.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/institutional-office-investors-2027/"
+ },
+ {
+  "headline": "Cole Haan is returning to SoHo with a lease covering roughly 3,900 square feet at 584 Broadway.",
+  "source": "commercialobserver.com",
+  "url": "https://commercialobserver.com/2026/12/cole-haan-584-broadway-lease/"
+ },
+ {
+  "headline": "The New York Times launched the Times Square ball drop on New Year's Eve 1907, near the newly opened Knickerbocker Hotel, whose retail space has now been sold.",
+  "source": "britannica.com",
+  "url": "https://www.britannica.com/story/why-do-we-drop-a-ball-on-new-years-eve ; https://en.wikipedia.org/wiki/The_Knickerbocker_Hotel ; https://commercialobserver.com/2026/12/gindi-capital-buys-1466-broadway-retail/"
+ }
+]
